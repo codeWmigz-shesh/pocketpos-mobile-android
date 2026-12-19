@@ -1,0 +1,29 @@
+# Android build output and local machine state
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Never commit distributable APKs or other generated Android packages
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing material and local secrets
+*.jks
+*.keystore
+keystore.properties
+*.pem
+*.p12
+*.key
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

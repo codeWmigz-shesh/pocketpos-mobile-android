@@ -1,0 +1,30 @@
+PocketPOS Android App - Proprietary License
+
+Copyright (c) 2026 PocketPOS and its licensors. All rights reserved.
+
+This repository contains documentation and links to compiled PocketPOS Android
+application packages ("Software"). The Software is proprietary. No source code
+license is granted by this notice, and no copyright or other intellectual
+property rights are transferred.
+
+Subject to applicable law, the copyright holder grants the individual
+downloader a limited, non-exclusive, non-transferable, revocable license to
+download and install an unmodified official release of the Software on Android
+devices under that individual's control, and to use it for the individual's
+or their business's internal operations.
+
+You may not redistribute, sell, sublicense, modify, or create derivative works
+of the Software without prior written permission from the copyright holder.
+Nothing in this notice restricts rights that cannot lawfully be restricted,
+including any rights granted by applicable law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH
+THE SOFTWARE OR ITS USE.
+
+This license applies to the compiled application distributed through this
+repository. Third-party components included in an APK may be subject to their
+own licenses, which remain applicable to those components.
