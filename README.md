@@ -4,7 +4,7 @@ PocketPOS is an offline-first point-of-sale and inventory management app for mic
 
 ## Download
 
-Download the APK from the [latest GitHub Release](https://github.com/OWNER/pocketpos-android/releases/latest). APK files are attached to releases and are intentionally not committed to this repository. Install only APKs published on this repository's Releases page.
+Download the APK from the [latest GitHub Release](https://github.com/OWNER/pocketpos-mobile-android/releases/latest). APK files are attached to releases and are intentionally not committed to this repository. Install only APKs published on this repository's Releases page.
 
 See [Install PocketPOS](docs/INSTALL.md) before installing. Android may display a warning when installing an APK outside Google Play.
 
@@ -18,8 +18,8 @@ See [Install PocketPOS](docs/INSTALL.md) before installing. Android may display 
 
 ## Help and feedback
 
-- [Report a bug](https://github.com/OWNER/pocketpos-android/issues/new?template=bug_report.md)
-- [Request a feature](https://github.com/OWNER/pocketpos-android/issues/new?template=feature_request.md)
+- [Report a bug](https://github.com/OWNER/pocketpos-mobile-android/issues/new?template=bug_report.md)
+- [Request a feature](https://github.com/OWNER/pocketpos-mobile-android/issues/new?template=feature_request.md)
 
 When opening an issue, include the PocketPOS version, Android version, and steps to reproduce. Do not post passwords, payment details, customer or employee information, sales records, backups, or other sensitive data. Issues in this public repository may be visible to everyone.
 

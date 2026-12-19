@@ -1,6 +1,6 @@
 # Install PocketPOS for Android
 
-PocketPOS is distributed as an APK through [GitHub Releases](https://github.com/OWNER/pocketpos-android/releases). The APK is not stored in the repository. Replace `OWNER` in this link with the GitHub account or organization that owns this repository before publishing.
+PocketPOS is distributed as an APK through [GitHub Releases](https://github.com/codeWmigz-shesh/pocketpos-mobile-android/releases/tag/v1.0.0). The APK is not stored in the repository. Replace `OWNER` in this link with the GitHub account or organization that owns this repository before publishing.
 
 ## Before you install
 
